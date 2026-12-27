@@ -45,7 +45,7 @@ const Home = () => {
           <div className="absolute w-[280px] h-[280px] md:w-[420px] md:h-[420px] rounded-full bg-gray-200/70 -z-10" />
 
           <img
-            src="/profile.png"
+            src={`${import.meta.env.BASE_URL}profile.png`}
             alt="David Jiya"
             className="relative w-full max-w-md md:max-w-lg h-[420px] md:h-[540px] object-contain object-bottom animate-fade-in transition-transform duration-500 hover:scale-[1.02]"
           />
@@ -156,7 +156,7 @@ const Home = () => {
         {/* Project Image */}
         <div className="overflow-hidden rounded-2xl bg-gray-100 card-hover group">
           <img
-            src="/employee-sentiment-card.png"
+            src={`${import.meta.env.BASE_URL}employee-sentiment-card.png`}
             alt="Employee Sentiment Analysis project"
             className="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-105"
           />

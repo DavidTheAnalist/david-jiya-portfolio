@@ -10,7 +10,7 @@ const projectDetails = {
 
   description:
     "An internship project exploring employee email sentiment using Python, DistilBERT, TextBlob, Scikit-learn and exploratory machine learning.",
-     image: "/employee-sentiment-cover.png",
+     image: `${import.meta.env.BASE_URL}employee-sentiment-cover.png`,
 
   tools: [
     "Python",
@@ -63,8 +63,7 @@ const projectDetails = {
   category: "SQL Analysis / Exploratory Data Analysis",
   description:
     "An exploratory data analysis project using Microsoft SQL Server to investigate global COVID-19 cases, deaths, infection rates and vaccination progress.",
-    image: "/covid-19-cover.png",
-
+    image: `${import.meta.env.BASE_URL}covid-19-cover.png`,
   tools: [
     "Microsoft SQL Server",
     "T-SQL",
@@ -113,7 +112,7 @@ const projectDetails = {
   category: "Excel Analysis / Data Visualization",
   description:
     "An Excel-based analysis of customer demographics and purchasing behaviour, exploring factors associated with bike purchases through PivotTables and an interactive dashboard.",
-  image: "/bike-sales-cover.png",
+  image: `${import.meta.env.BASE_URL}bike-sales-cover.png`,
 
   tools: [
     "Microsoft Excel",
@@ -160,7 +159,7 @@ const projectDetails = {
   category: "Data Analytics / Tableau Visualization",
   description:
     "An interactive Tableau dashboard exploring Seattle Airbnb listing prices, geographical distribution, bedroom categories and estimated weekly revenue.",
-  image: "/seattle-airbnb-cover.png",
+  image: `${import.meta.env.BASE_URL}seattle-airbnb-cover.png`,
 
   tools: [
     "Tableau Public",
@@ -372,7 +371,7 @@ const ProjectDetails = () => {
       <div className="mt-24 border-t border-gray-200 pt-10">
         <Link
           to="/projects"
-          className="inline-flex items-center gap-2 text-sm font-semibold text-black hover:text-gray-500 transition"
+          className="inline-flex items-center gap-3 text-sm font-semibold text-black hover:text-blue-600 transition-colors duration-300"
         >
           <span className="text-xl">←</span>
           Back to All Projects

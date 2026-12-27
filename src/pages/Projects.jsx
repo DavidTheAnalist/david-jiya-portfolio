@@ -10,7 +10,7 @@ const featuredProject = {
   description:
     "A text analytics project involving employee feedback classification, sentiment analysis and identification of workplace concerns.",
   tools: ["Python", "Pandas", "Scikit-learn", "TextBlob"],
-  image: "/employee-sentiment-card.png",
+  image: `${import.meta.env.BASE_URL}employee-sentiment-card.png`,
 };
 
 const projects = [
@@ -18,7 +18,7 @@ const projects = [
     number: "02",
     slug: "covid-19-data-exploration",
     title: "COVID-19 Data Exploration",
-    image: "/covid-19-cover.png",
+    image: `${import.meta.env.BASE_URL}covid-19-cover.png`,
     category: "SQL Analysis",
     description:
       "An exploratory analysis of COVID-19 data using SQL to investigate infection rates, death percentages, vaccination progress and global trends.",
@@ -29,7 +29,7 @@ const projects = [
     slug: "bike-sales-dashboard",
     title: "Bike Sales Dashboard",
     category: "Excel Dashboard",
-    image: "/bike-sales-cover.png",
+    image: `${import.meta.env.BASE_URL}bike-sales-cover.png`,
     description:
       "An interactive Excel dashboard designed to explore bike sales performance and communicate important business insights through visualizations.",
     tools: ["Microsoft Excel", "Pivot Tables", "Charts"],
@@ -39,7 +39,7 @@ const projects = [
     slug: "seattle-airbnb-analysis",
     title: "Seattle Airbnb Analysis",
     category: "Data Visualization",
-    image: "/seattle-airbnb-cover.png",
+    image: `${import.meta.env.BASE_URL}seattle-airbnb-cover.png`,
     description:
       "An interactive Tableau visualization exploring Seattle Airbnb listings, pricing patterns and accommodation trends.",
     tools: ["Tableau", "Data Visualization"],
