@@ -1,5 +1,6 @@
 
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { useEffect } from "react";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -14,6 +15,10 @@ import Testimonials from "./pages/Testimonials";
 
 function AppLayout() {
   const location = useLocation();
+  
+  useEffect(() => {
+  window.scrollTo(0, 0);
+}, [location.pathname]);
 
 
   const hideFooter = location.pathname === "/contact";
